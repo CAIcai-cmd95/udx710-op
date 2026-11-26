@@ -1,3 +1,4 @@
+# 本清单只覆盖刷机相关文件与构建素材；说明性文档（说明.md / 出处与许可.md / 下载与校验.md）不列入
 79edbd9e4ae5d1d8b572d8663eb921069736ef0b7ee661920d3cde9855bc3d4f  Channel9.dll
 9a1f680624de3cf2de825021b01aba402079e327587cd87df0adc4052dfbf0fc  custom_exec_no_verify_3f28.bin
 91f3f3741e4e8ebd0eac259d3de5d7d6cd79fe2c31fd0e6ab4dd68a3087c6a2b  fdl1
@@ -9,7 +10,6 @@ ce0c3103ae7f12b853931f5cd6e2c20b8a9e576058324ad0438975d7fab226eb  rootfs-集成�
 67fedc12ffafda409d010c05733eb91324e4913d13ccccba8b742cdb9558e70f  sysupgrade-集成插件.bin
 fa385d9391763c95509b889b43bd1bc3c8d81ef44a04f5068fbc3896c40289fc  uboot.bin
 d4598fe5472bbf1fdfa08862201bbcd23ce6d3c253139a69bb544e808955965a  一键刷机.bat
-bc94a36b5144ebab252f46c39f5cbaec780f9d056f5b443a8dfbf57013714ab5  出处与许可.md
 8114343651da40dc969f99b1b37dc094a4701da62d6904a39d48359a193d6a8d  只写系统_已在Recovery.bat
 9836ce4df8b3dca107150785f4aaa0123da0612ec229f4db46fddaa8ce9dae4e  构建素材/overlay/_link_ddnsto.txt
 fd6363e98d6b41fe14e97ed3fd8a167370a69cf64c69256717c5848df2b1e6ce  构建素材/overlay/etc/config/ddnsto
@@ -31,4 +31,3 @@ c67b6377cb7b767ec62f01089153372a99b08dc68cfb85176188ae529487bb0d  构建素材/o
 2ba2829b657d92b4e78b070f7e2d424cc977c18f88f4d110f4114365b65ffafa  构建素材/overlay/usr/share/ucode/luci/template/ddnsto/index.ut
 c9eb38b6e1893c35ff49ed5a309eacb219ecf3151c75b3453fc68b709cc479da  构建素材/overlay/usr/share/ucode/luci/template/smsfwd/index.ut
 bab60391b2b6c1ae5d2a95d283b99570df98182d2d3322aaea30ba216cd0bd99  构建素材/payload.tar.gz
-958942702239a772af55ba6e713c5d7862cddb38af5dcd35ec0f38d8aa03af73  说明.md
