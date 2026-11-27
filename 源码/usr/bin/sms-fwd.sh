@@ -103,7 +103,7 @@ while IFS='	' read -r sndr sct ref cnt tot idxs text; do
     fi
 
     if [ "$cnt" -lt "$tot" ]; then
-        # 长短信还没收齐：先等，别发半截；等够 WAIT 轮（默认 30 轮）就发已收到的部分
+        # 长短信还没收齐：先等，别发半截；等够 WAIT 轮（默认 30 × 10 秒 ≈ 5 分钟）就发已收到的部分
         if grep -q "^$key$" "$SEEN" 2>/dev/null; then
             continue
         fi
