@@ -1,4 +1,4 @@
-# 本清单只覆盖刷机相关文件与构建素材；说明性文档（说明.md / 出处与许可.md / 下载与校验.md）不列入
+# 本清单只覆盖刷机相关文件与构建素材；说明性文档（说明.md / 出处与许可.md / 下载与校验.md / 修复记录.md）不列入
 79edbd9e4ae5d1d8b572d8663eb921069736ef0b7ee661920d3cde9855bc3d4f  Channel9.dll
 9a1f680624de3cf2de825021b01aba402079e327587cd87df0adc4052dfbf0fc  custom_exec_no_verify_3f28.bin
 91f3f3741e4e8ebd0eac259d3de5d7d6cd79fe2c31fd0e6ab4dd68a3087c6a2b  fdl1
@@ -9,8 +9,8 @@ ce0c3103ae7f12b853931f5cd6e2c20b8a9e576058324ad0438975d7fab226eb  rootfs-集成�
 5b93f5b2c4485aefd228fda53ce295cb456c5e98f427f3f165d431028ee4c0dc  spd_dump.exe
 67fedc12ffafda409d010c05733eb91324e4913d13ccccba8b742cdb9558e70f  sysupgrade-集成插件.bin
 fa385d9391763c95509b889b43bd1bc3c8d81ef44a04f5068fbc3896c40289fc  uboot.bin
-37c751472ef68b19a8d1e62553138e20bbbe3dc436e0cde3a4c003692f95eaff  一键刷机.bat
-9219020a243f249cd8c3174c17214abe4db8e6bece33471dbe198b55ff5350b7  只写系统_已在Recovery.bat
+7a721a2e365695dbd3fa14b8aa94d9986017932c0bf1cbf364277bb1372fbe93  一键刷机.bat
+e0efe2a6dcb4cd961913b720c75478a286597fc43703d3e69b7602bb614e483e  只写系统_已在Recovery.bat
 9836ce4df8b3dca107150785f4aaa0123da0612ec229f4db46fddaa8ce9dae4e  构建素材/overlay/_link_ddnsto.txt
 fd6363e98d6b41fe14e97ed3fd8a167370a69cf64c69256717c5848df2b1e6ce  构建素材/overlay/etc/config/ddnsto
 72b573b77054e220bf1e7b4dd2298d9a3e40cfc33638afb7220436c452e32a30  构建素材/overlay/etc/config/smsfwd
